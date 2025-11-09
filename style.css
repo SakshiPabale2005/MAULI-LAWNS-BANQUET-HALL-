@@ -1,0 +1,197 @@
+
+Body {
+Font-family: Arial, sans-serif;
+Margin: 0;
+Padding: 0;
+}
+
+Header {
+Background-color: #4CAF50;
+Padding: 15px;
+Color: white;
+Text-align: center;
+}
+
+Nav {
+  Display: flex;
+  Flex-wrap: wrap; /* allows menu items to wrap */
+  Justify-content: center;
+  Gap: 15px; /* spacing between menu items */
+  Padding: 10px 0;
+}
+
+Nav a {
+Margin: 0 10px;
+Color: white;
+Text-decoration: none;
+}
+
+Section {
+Padding: 25px;
+Border-bottom: 1px solid #ccc;
+}
+
+Form input, form button {
+Padding: 8px;
+Margin: 10px 0;
+Width: 250px;
+}
+
+Footer {
+Background-color: #333;
+Color: white;
+Padding: 10px;
+Text-align: center;
+}
+#gallery {
+Text-align: center;
+}
+
+.gallery-item {
+Display: inline-block;
+Margin: 10px;
+Text-align: center;
+}
+
+.gallery-item img {
+Margin: 10px;
+Border-radius: 10px;
+Box-shadow: 0 0 5px gray;
+Display: block;
+Margin: 0 auto;
+}
+#extra-contact {
+Padding: 25px;
+Text-align: center;
+Background-color: #f9f9f9; /* light background */
+}
+
+#extra-contact h2 {
+Margin-bottom: 15px;
+}
+
+#extra-contact iframe {
+Border-radius: 10px;
+Box-shadow: 0 0 10px rgba(0,0,0,0.2);
+Max-width: 100%;
+Height: 300px;
+}
+#contact a {
+Display: inline-block;
+Margin: 8px 5px;
+Padding: 10px 15px;
+Background-color: #4CAF50;
+Color: white;
+Text-decoration: none;
+Border-radius: 5px;
+Box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+Transition: background-color 0.3s ease;
+}
+
+#contact a:hover {
+Background-color: #45a049;
+}
+/* Google Form Button Style */
+.google-form-button {
+Display: inline-block;
+Background-color: #28a745;
+Color: white;
+Padding: 12px 25px;
+Border-radius: 8px;
+Text-decoration: none;
+Font-size: 18px;
+Font-weight: bold;
+Margin-bottom: 20px;
+Box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+Transition: background-color 0.3s ease;
+}
+
+.google-form-button:hover {
+Background-color: #218838;
+}
+
+/* Center the Book Now section content */
+#book {
+Text-align: center;
+}
+
+#book form {
+Display: inline-block;
+Margin-top: 20px;
+}
+
+/* Better form inputs */
+Form input, form button {
+Max-width: 100%;
+Width: 250px;
+Border: 1px solid #ccc;
+Border-radius: 5px;
+Box-sizing: border-box;
+}
+
+/* Optional: Consistent heading style */
+H2 {
+Color: #333;
+Margin-bottom: 15px;
+}
+/* === Success Popup and Confetti === */
+#successPopup {
+  Position: fixed;
+  Top: 0;
+  Left: 0;
+  Width: 100%;
+  Height: 100%;
+  Background: rgba(0, 128, 0, 0.8);
+  Display: flex;
+  Justify-content: center;
+  Align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  Background: white;
+  Padding: 30px;
+  Border-radius: 12px;
+  Text-align: center;
+  Box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.popup-content h2 {
+  Color: #28a745;
+}
+
+.popup-content button {
+  Padding: 10px 20px;
+  Background-color: #28a745;
+  Color: white;
+  Border: none;
+  Border-radius: 8px;
+  Margin-top: 15px;
+  Cursor: pointer;
+}
+
+.popup-content button:hover {
+  Background-color: #218838;
+}
+
+/* Simple confetti animation (optional) */
+.confetti {
+  Position: fixed;
+  Width: 100%;
+  Height: 100%;
+  Pointer-events: none;
+  Background: repeating-linear-gradient(
+    45deg,
+    #ff0 0 10px,
+    #f0f 10px 20px,
+    #0ff 20px 30px
+  );
+  Animation: fadeOut 3s ease-out forwards;
+}
+
+@keyframes fadeOut {
+  To {
+    Opacity: 0;
+    Transform: translateY(100%);
+  }
+}
